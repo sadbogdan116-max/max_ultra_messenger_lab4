@@ -1,0 +1,5 @@
+﻿true_category,account,network,printer,software
+account,2,1,0,1
+network,1,2,1,0
+printer,0,0,2,2
+software,0,0,0,4
